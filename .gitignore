@@ -1,0 +1,16 @@
+# Data (too large for GitHub; sources are listed in the README)
+data/
+*.tif
+*.gpkg
+*.gdb/
+*.shp
+*.dbf
+*.shx
+*.prj
+*.geojson
+
+# macOS and Python clutter
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
